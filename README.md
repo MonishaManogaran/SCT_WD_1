@@ -1,14 +1,17 @@
-# Responsive Landing Page:
+🌐 Responsive Landing Page:
 
 This is a responsive single-page landing website built using **HTML**, **CSS**, **Bootstrap**, and **JavaScript**. It includes smooth background transitions based on scroll and navigation interactions, making the user experience dynamic and engaging.
 
-## 📌 Features:
+📌 Features:
 
 -  Dynamic background color changes based on the visible section
 -  URL hash navigation (e.g., `#about`, `#services`) with color updates
 -  Responsive layout using **Bootstrap 4**
 -  Scroll-based section detection using `getBoundingClientRect`
 -  Clean and minimal UI for demonstration purposes
+
+📌 Demo:
+https://monishamanogaran.github.io/SCT_WD_1/
 
 
 How It Works:
